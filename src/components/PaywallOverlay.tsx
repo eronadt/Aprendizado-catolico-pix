@@ -9,7 +9,7 @@ const PaywallOverlay = () => {
   const pixKey = "61844073335";
 
   useEffect(() => {
-    const timer = setTimeout(() => setVisible(true), 30000);
+    const timer = setTimeout(() => setVisible(true), 90000);
     return () => clearTimeout(timer);
   }, []);
 
